@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.54.1
+
+- Home Assistant base image `21.1.0` → `21.1.1`: OpenSSL `3.5.9-r2`
+  ([app-base releases](https://github.com/hassio-addons/app-base/releases)).
+
 ## 0.2.54
 
 - Hawser `0.2.53` → `0.2.54`: honours `HTTPS_PROXY`/`HTTP_PROXY` for the Edge
