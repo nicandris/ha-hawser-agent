@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.54.2
+
+- Home Assistant base image `21.1.1` → `22.0.0`: Alpine `3.24` → `3.25`, OpenSSL `3.5.10`
+  ([app-base releases](https://github.com/hassio-addons/app-base/releases)).
+
 ## 0.2.54.1
 
 - Home Assistant base image `21.1.0` → `21.1.1`: OpenSSL `3.5.9-r2`
