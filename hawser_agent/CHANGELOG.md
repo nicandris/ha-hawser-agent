@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.54.3
+
+- A Hawser crash, or a missing `token`, now shows the add-on as **failed** instead of
+  just stopped.
+
 ## 0.2.54.2
 
 - Home Assistant base image `21.1.1` → `22.0.0`: Alpine `3.24` → `3.25`, OpenSSL `3.5.10`
